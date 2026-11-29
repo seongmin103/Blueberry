@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+
+body { margin: 0; font-family: Arial, sans-serif; color: #25213b; background: #faf9ff; }
+
+a { text-decoration: none; }
+
+.top { padding: 22px 16px 14px; text-align: center; background: #47336e; color: white; }
+
+h1 { margin: 0; font-size: 28px; }
+
+.top p { margin: 8px 0 0; font-size: 14px; }
+
+nav { background: #e8e0f5; text-align: center; padding: 14px; }
+
+nav a { color: #47336e; font-weight: bold; margin: 0 18px; }
+
+nav a:hover { text-decoration: underline; }
+
+main { max-width: 960px; margin: 35px auto; padding: 0 20px; min-height: 55vh; }
+
+.hero, .product { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 30px; background: white; border-radius: 18px; padding: 28px; box-shadow: 0 4px 18px #33214a12; }
+
+.hero h2 { font-size: 34px; line-height: 1.35; margin: 12px 0; }
+
+.tag { color: #7954b5; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+
+.hero img, .product img { display: block; width: 100%; border-radius: 14px; }
+
+.button, .buy { display: inline-block; background: #6945a4; color: white; padding: 13px 22px; border: 0; border-radius: 9px; font-size: 15px; cursor: pointer; }
+
+.button { margin-top: 12px; }
+
+.button:hover, .buy:hover { background: #4c2d81; }
+
+.intro { margin-top: 42px; text-align: center; }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+
+.features article { background: #eee8f8; border-radius: 12px; padding: 22px 12px; }
+
+.features p { font-size: 14px; }
+
+.details h2 { margin-bottom: 10px; }
+
+.price { font-size: 24px; font-weight: bold; color: #5c3b93; }
+
+.price small { font-size: 12px; color: #777; font-weight: normal; }
+
+.quantity { display: flex; gap: 14px; align-items: center; margin: 24px 0; }
+
+.quantity button { width: 35px; height: 35px; background: #eee8f8; border: 0; border-radius: 7px; font-size: 20px; cursor: pointer; }
+
+.buy { width: 100%; }
+
+#message { color: #4a357a; font-weight: bold; }
+
+.notice { font-size: 12px; color: #777; }
+
+footer { background: #30214f; color: white; text-align: center; padding: 24px 12px; font-size: 13px; }
+
+footer a { color: #e0d1ff; overflow-wrap: anywhere; }
+
+@media (max-width: 650px) {
+  h1 { font-size: 24px; }
+  main { margin: 20px auto; }
+  .hero, .product { grid-template-columns: 1fr; padding: 20px; }
+  .hero h2 { font-size: 28px; }
+  .features { grid-template-columns: 1fr; }
+}
